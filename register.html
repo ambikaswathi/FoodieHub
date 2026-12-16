@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register | FoodieHub</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- LEFT SIDEBAR -->
+<aside class="sidebar">
+    <h2>🍔 FoodieHub</h2>
+    <a href="index.html">🏠 Home</a>
+    <a href="menu.html">🍕 Menu</a>
+    <a href="dashboard.html">📊 Dashboard</a>
+    <a href="cart.html">🛒 Cart</a>
+</aside>
+
+<!-- MAIN CONTENT -->
+<main class="main-content">
+
+<header class="navbar">
+    <h1>🍔 FoodieHub</h1>
+</header>
+
+<!-- BACK BUTTON -->
+<button class="back-btn" onclick="history.back()">← Back</button>
+
+<div class="form-card">
+
+    <h2>Create Your Account 🎉</h2>
+
+    <form onsubmit="event.preventDefault(); alert('Demo registration successful!'); location.href='login.html';">
+
+        <input type="text" placeholder="Full Name" required>
+
+        <input type="email" placeholder="Email Address" required>
+
+        <input type="tel" placeholder="Phone Number" required>
+
+        <input type="password" placeholder="Create Password" required>
+
+        <input type="password" placeholder="Confirm Password" required>
+
+        <button type="submit">Create Account</button>
+
+    </form>
+
+    <p>Already have an account? <a href="login.html">Login</a></p>
+
+</div>
+
+</main>
+
+</body>
+</html>

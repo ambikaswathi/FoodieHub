@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout | FoodieHub</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- LEFT SIDEBAR -->
+<aside class="sidebar">
+    <h2>🍔 FoodieHub</h2>
+    <a href="index.html">🏠 Home</a>
+    <a href="menu.html">🍕 Menu</a>
+    <a href="dashboard.html">📊 Dashboard</a>
+    <a href="cart.html">🛒 Cart</a>
+</aside>
+
+<!-- MAIN CONTENT -->
+<main class="main-content">
+
+<header class="navbar">
+    <h1>🍔 FoodieHub</h1>
+</header>
+
+<!-- BACK BUTTON -->
+<button class="back-btn" onclick="history.back()">← Back</button>
+
+<main class="page-container">
+
+    <div class="form-card">
+        <h2>Delivery Details 📍</h2>
+
+        <input id="customer-name" placeholder="Full Name" required>
+
+        <input id="customer-phone" type="tel" placeholder="Phone Number" required>
+
+        <textarea id="customer-address" placeholder="Full Delivery Address" rows="4"></textarea>
+
+        <h3>Payment Method</h3>
+        <p>Cash on Delivery (Demo)</p>
+
+        <button onclick="placeOrder()">Confirm Order</button>
+    </div>
+
+</main>
+</main>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
